@@ -1,0 +1,34 @@
+Perform following Query 
+1. Create Employee_master table with data using Employee table.
+MariaDB [2CSE25_1688]> CREATE TABLE Employee_master AS
+    -> SELECT * FROM EMPLOYEE;
+Query OK, 14 rows affected (0.009 sec)
+Records: 14  Duplicates: 0  Warnings: 0
+
+
+2. Delete all record into Employee_master whose DeptNo is 10 
+MariaDB [2CSE25_1688]> DELETE FROM Employee_master
+    -> WHERE DEPTNO = 10;
+Query OK, 1 row affected (0.002 sec)
+
+
+3. Update 10% in his salary of DEPTNO 20 into Employee_Master. 
+MariaDB [2CSE25_1688]> UPDATE Employee_master
+    -> SET SAL = SAL + (SAL * 0.10)
+    -> WHERE DEPTNO = 20;
+Query OK, 6 rows affected (0.002 sec)
+Rows matched: 6  Changed: 6  Warnings: 0
+
+
+4. Alter SAL with size 10,2 in Employee_Master. 
+MariaDB [2CSE25_1688]> ALTER TABLE Employee_master
+    -> MODIFY SAL DECIMAL(10,2);
+Query OK, 13 rows affected (0.034 sec)
+Records: 13  Duplicates: 0  Warnings: 0
+
+
+5. Drop Employee_master Table. 
+MariaDB [2CSE25_1688]> DROP TABLE Employee_master;
+Query OK, 0 rows affected (0.009 sec)
+
+ 
